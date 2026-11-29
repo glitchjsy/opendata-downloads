@@ -4852,6 +4852,17 @@
       "longitude": -0.91779
     },
     {
+      "name": "United Foods Limited",
+      "rating": 5,
+      "createdAt": "13/07/2022",
+      "address1": "Centrestore",
+      "address2": "La Route de la Trinité",
+      "address3": "Jersey",
+      "postCode": "JE3 5JP",
+      "latitude": 49.216634,
+      "longitude": -2.096009
+    },
+    {
       "name": "Dolphin Cottage",
       "rating": 5,
       "createdAt": "19/06/2025",
@@ -5042,12 +5053,12 @@
       "name": "Pizza Lovers Limited",
       "rating": 4,
       "createdAt": "16/04/2025",
-      "address1": "Mont Felard",
-      "address2": "La Route de St. Aubin",
-      "address3": "St. Lawrence",
-      "postCode": "JE3 1LL",
-      "latitude": 49.198121,
-      "longitude": -2.147153
+      "address1": "Takeaway",
+      "address2": "49  La Colomberie",
+      "address3": "St. Helier",
+      "postCode": "JE2 4QA",
+      "latitude": 49.18187,
+      "longitude": -2.10039
     },
     {
       "name": "Cafe 790",
@@ -7666,6 +7677,17 @@
       "postCode": "JE3 9HB",
       "latitude": 49.188577,
       "longitude": -2.040517
+    },
+    {
+      "name": "British Show Jumping Association (Jersey)",
+      "rating": 5,
+      "createdAt": "06/11/2026",
+      "address1": "Mont Cochon Farm",
+      "address2": "La Rue de Trachy",
+      "address3": "St. Helier",
+      "postCode": null,
+      "latitude": 49.197973,
+      "longitude": -2.13449
     },
     {
       "name": "Dunell's La Cave (St Helier)",
