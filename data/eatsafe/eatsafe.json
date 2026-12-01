@@ -6575,8 +6575,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4GJ",
-      "latitude": 49.18497,
-      "longitude": -2.09885
+      "latitude": 49.1867,
+      "longitude": -2.09747
     },
     {
       "name": "Jersey College for Girls",
@@ -7426,7 +7426,7 @@
       "longitude": -2.08881
     },
     {
-      "name": "Pink Panda Van/Pando's/Private Panda",
+      "name": "Private Panda",
       "rating": 5,
       "createdAt": "03/12/2024",
       "address1": null,
