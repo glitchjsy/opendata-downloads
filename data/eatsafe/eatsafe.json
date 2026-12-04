@@ -1224,7 +1224,7 @@
     {
       "name": "Superdrug",
       "rating": 5,
-      "createdAt": "21/07/2023",
+      "createdAt": "30/11/2026",
       "address1": "Rutland House",
       "address2": "76-78 King Street",
       "address3": "St. Helier",
@@ -5523,17 +5523,6 @@
       "longitude": null
     },
     {
-      "name": "Fireside Events",
-      "rating": 5,
-      "createdAt": "04/05/2025",
-      "address1": null,
-      "address2": null,
-      "address3": null,
-      "postCode": null,
-      "latitude": null,
-      "longitude": null
-    },
-    {
       "name": "Vasco Da Gama Take Away",
       "rating": 3,
       "createdAt": "03/12/2024",
@@ -6129,8 +6118,8 @@
     },
     {
       "name": "Saturday Lunches",
-      "rating": 3,
-      "createdAt": "28/02/2023",
+      "rating": 4,
+      "createdAt": "28/11/2026",
       "address1": "St. Mary Youth & Community Centre",
       "address2": "La Rue du Pont",
       "address3": "St. Mary",
@@ -7428,7 +7417,7 @@
     {
       "name": "Private Panda",
       "rating": 5,
-      "createdAt": "03/12/2024",
+      "createdAt": "26/11/2026",
       "address1": null,
       "address2": null,
       "address3": null,
