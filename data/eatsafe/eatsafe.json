@@ -10825,6 +10825,17 @@
       "longitude": -2.109772
     },
     {
+      "name": "Le Coin Cache Bistro",
+      "rating": 5,
+      "createdAt": "12/11/2026",
+      "address1": "Former Bracewell's Restaurant",
+      "address2": "La Rue du Crocquet",
+      "address3": "St. Brelade",
+      "postCode": "JE3 8BZ",
+      "latitude": 49.189334,
+      "longitude": -2.169974
+    },
+    {
       "name": "Bessie' Bakes Jersey",
       "rating": 5,
       "createdAt": "17/04/2026",
