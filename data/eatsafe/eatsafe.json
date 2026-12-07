@@ -9978,6 +9978,17 @@
       "longitude": null
     },
     {
+      "name": "Seaweed Central",
+      "rating": 4,
+      "createdAt": "12/11/2026",
+      "address1": null,
+      "address2": null,
+      "address3": null,
+      "postCode": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "name": "La Bottega",
       "rating": 4,
       "createdAt": "21/11/2025",
