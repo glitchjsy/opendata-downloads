@@ -2795,17 +2795,6 @@
       "longitude": -2.102542
     },
     {
-      "name": "Silkworth Lodge",
-      "rating": 5,
-      "createdAt": "02/11/2026",
-      "address1": "Silkworth",
-      "address2": "6 Vauxhall Street",
-      "address3": "St. Helier",
-      "postCode": "JE2 4TJ",
-      "latitude": 49.18785,
-      "longitude": -2.10496
-    },
-    {
       "name": "Merton Hotel",
       "rating": 5,
       "createdAt": "15/07/2025",
@@ -4742,17 +4731,6 @@
       "longitude": -2.072987
     },
     {
-      "name": "Oakwell Short Break Centre",
-      "rating": 4,
-      "createdAt": "29/07/2024",
-      "address1": "Park Estate",
-      "address2": "St. Brelade",
-      "address3": "St. Brelade",
-      "postCode": "JE3 8EQ",
-      "latitude": 49.193024,
-      "longitude": -2.199614
-    },
-    {
       "name": "Alvin's Hot Stuff Pizza",
       "rating": 4,
       "createdAt": "22/07/2024",
@@ -5061,17 +5039,6 @@
       "longitude": -2.10039
     },
     {
-      "name": "Cafe 790",
-      "rating": 5,
-      "createdAt": "06/02/2025",
-      "address1": "Strive Jersey",
-      "address2": "L'Avenue de la Reine Elizabeth II",
-      "address3": "St. Peter",
-      "postCode": "JE3 7BP",
-      "latitude": 49.206594,
-      "longitude": -2.187314
-    },
-    {
       "name": "Botana",
       "rating": 3,
       "createdAt": "10/07/2025",
@@ -5325,7 +5292,7 @@
       "longitude": -3.53281
     },
     {
-      "name": "Cheshire Homes",
+      "name": "Jersey Cheshire Home",
       "rating": 5,
       "createdAt": "06/03/2025",
       "address1": "Cheshire Home",
@@ -10383,6 +10350,28 @@
       "postCode": "JE2 4WF",
       "latitude": 49.1842,
       "longitude": -2.10537
+    },
+    {
+      "name": "Golden Bowl",
+      "rating": 3,
+      "createdAt": "17/11/2026",
+      "address1": "Matthew House Kiosk",
+      "address2": "Gorey Village Main Road",
+      "address3": "Grouville",
+      "postCode": "JE3 9EP",
+      "latitude": 49.195959,
+      "longitude": -2.03384
+    },
+    {
+      "name": "Namit Jsy",
+      "rating": 5,
+      "createdAt": "16/11/2026",
+      "address1": null,
+      "address2": null,
+      "address3": null,
+      "postCode": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "name": "Jerikusina",
