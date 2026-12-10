@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:48:49.713Z",
+  "generatedAt": "2026-12-10T16:03:16.682Z",
   "datasets": {
     "eatsafe": {
       "files": [
@@ -113,11 +113,11 @@
       "files": [
         {
           "path": "foi-requests/foi-requests.json",
-          "sizeBytes": 2079526
+          "sizeBytes": 2080330
         },
         {
           "path": "foi-requests/foi-requests.csv",
-          "sizeBytes": 1079095
+          "sizeBytes": 1079473
         }
       ]
     },
@@ -137,7 +137,7 @@
       "files": [
         {
           "path": "parking-spaces/parking-spaces.csv",
-          "sizeBytes": 8038304
+          "sizeBytes": 8052403
         }
       ]
     }

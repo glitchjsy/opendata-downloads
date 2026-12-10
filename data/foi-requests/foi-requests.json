@@ -2,10 +2,38 @@
   "pagination": {
     "totalPages": 1,
     "page": 1,
-    "totalItems": 9357,
+    "totalItems": 9361,
     "limit": 1000000
   },
   "results": [
+    {
+      "author": "Cabinet Office",
+      "publishDate": "2026-11-12",
+      "producer": "Freedom of Information office",
+      "id": 9821,
+      "title": "The Policy Centre"
+    },
+    {
+      "author": "Employment, Social Security and Housing",
+      "publishDate": "2026-11-12",
+      "producer": "Freedom of Information office",
+      "id": 9820,
+      "title": "Andium Flooring Grants"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-11",
+      "producer": "Freedom of Information office",
+      "id": 9817,
+      "title": "Recycling"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-11",
+      "producer": "Freedom of Information office",
+      "id": 9816,
+      "title": "Historic PFOS Chemicals"
+    },
     {
       "author": "Government of Jersey",
       "publishDate": "2026-12-01",
