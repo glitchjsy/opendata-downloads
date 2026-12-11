@@ -5446,17 +5446,6 @@
       "longitude": null
     },
     {
-      "name": "Voisins Home",
-      "rating": 5,
-      "createdAt": "14/07/2023",
-      "address1": "31 Don Street",
-      "address2": "St. Helier",
-      "address3": "St. Helier",
-      "postCode": "JE2 4TQ",
-      "latitude": 49.18517,
-      "longitude": -2.10554
-    },
-    {
       "name": "Alfonso (Food Trailer)",
       "rating": 3,
       "createdAt": "15/06/2023",
@@ -7844,17 +7833,6 @@
       "longitude": -2.020463
     },
     {
-      "name": "Quidsin.com",
-      "rating": 5,
-      "createdAt": "06/05/2025",
-      "address1": "7  Esplanade",
-      "address2": null,
-      "address3": "St. Helier",
-      "postCode": "JE2 3QB",
-      "latitude": 49.18325,
-      "longitude": -2.10934
-    },
-    {
       "name": "Leonidas",
       "rating": 4,
       "createdAt": "29/10/2025",
@@ -8528,7 +8506,7 @@
     {
       "name": "The White Horse Inn",
       "rating": 4,
-      "createdAt": "31/05/2022",
+      "createdAt": "19/11/2026",
       "address1": "Dicq Road",
       "address2": "St. Saviour",
       "address3": "St. Saviour",
