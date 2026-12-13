@@ -789,8 +789,8 @@
       "address2": null,
       "address3": null,
       "postCode": null,
-      "latitude": 49.208939,
-      "longitude": -2.064273
+      "latitude": 49.217728,
+      "longitude": -2.051631
     },
     {
       "name": "Morrisons Daily (Bath Street)",
@@ -943,8 +943,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18573,
+      "longitude": -2.104436
     },
     {
       "name": "Quick Stop",
@@ -976,8 +976,8 @@
       "address2": "St. John",
       "address3": "St. John",
       "postCode": "JE3 4EJ",
-      "latitude": 49.227283,
-      "longitude": -2.147582
+      "latitude": 49.232167,
+      "longitude": -0.192676
     },
     {
       "name": "Cafe Ouen",
@@ -1009,8 +1009,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3GA",
-      "latitude": 48.181713,
-      "longitude": 2.730641
+      "latitude": 49.19229,
+      "longitude": -2.10276
     },
     {
       "name": "The Good Stone",
@@ -1053,8 +1053,8 @@
       "address2": "Le Mont Cochon",
       "address3": "St. Helier",
       "postCode": "JE2 3JB",
-      "latitude": 49.200905,
-      "longitude": -2.129541
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "The Old Bake House Cafe",
@@ -1064,8 +1064,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3JA",
-      "latitude": 47.64055,
-      "longitude": 6.841981
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "The Tenby",
@@ -1361,8 +1361,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.19229,
-      "longitude": -2.10276
+      "latitude": 49.18668,
+      "longitude": -2.1042
     },
     {
       "name": "The Jersey Tea Company Ltd",
@@ -1416,8 +1416,19 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3ZQ",
-      "latitude": 47.64055,
-      "longitude": 6.841981
+      "latitude": 49.185665,
+      "longitude": -2.110228
+    },
+    {
+      "name": "Petisco Tradicional",
+      "rating": 4,
+      "createdAt": "22/07/2022",
+      "address1": "3-4 Marrett House",
+      "address2": "Roseville Street",
+      "address3": "Jersey",
+      "postCode": "JE2 4PL",
+      "latitude": 49.179602,
+      "longitude": -2.101092
     },
     {
       "name": "Moita's Bistro",
@@ -1768,8 +1779,8 @@
       "address2": "La Vallée de Rozel",
       "address3": "St. Martin",
       "postCode": "JE3 6AJ",
-      "latitude": 49.232171,
-      "longitude": -2.0499
+      "latitude": 49.217728,
+      "longitude": -2.051631
     },
     {
       "name": "Grouville Football Club",
@@ -4467,17 +4478,6 @@
       "longitude": -2.110228
     },
     {
-      "name": "Memory Maker",
-      "rating": 5,
-      "createdAt": "06/03/2023",
-      "address1": null,
-      "address2": null,
-      "address3": null,
-      "postCode": null,
-      "latitude": null,
-      "longitude": null
-    },
-    {
       "name": "CAKEMUSE",
       "rating": 4,
       "createdAt": "30/01/2023",
@@ -4828,6 +4828,17 @@
       "postCode": "JE2 4ST",
       "latitude": 52.47135,
       "longitude": -0.91779
+    },
+    {
+      "name": "Island's Choice Bakery",
+      "rating": 2,
+      "createdAt": "02/09/2025",
+      "address1": "Unit A",
+      "address2": "First Tower Business Park",
+      "address3": "St. Helier",
+      "postCode": "JE2 4ZJ",
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "United Foods Limited",
