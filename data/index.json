@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:07:29.929Z",
+  "generatedAt": "2026-12-14T16:27:56.514Z",
   "datasets": {
     "eatsafe": {
       "files": [
@@ -137,7 +137,7 @@
       "files": [
         {
           "path": "parking-spaces/parking-spaces.csv",
-          "sizeBytes": 8091659
+          "sizeBytes": 8105507
         }
       ]
     }
