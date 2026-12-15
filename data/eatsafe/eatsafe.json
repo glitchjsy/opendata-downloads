@@ -6788,6 +6788,17 @@
       "longitude": -2.110228
     },
     {
+      "name": "La Robeline Cider Brewery",
+      "rating": 4,
+      "createdAt": "18/02/2019",
+      "address1": null,
+      "address2": null,
+      "address3": null,
+      "postCode": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "name": "Charlie Farley's Too",
       "rating": 5,
       "createdAt": "01/07/2025",
@@ -9363,8 +9374,8 @@
     },
     {
       "name": "The Padel Pad",
-      "rating": 4,
-      "createdAt": "25/07/2023",
+      "rating": 5,
+      "createdAt": "23/11/2026",
       "address1": "St Clements Golf & Sports Centre",
       "address2": "Plat Douet Road",
       "address3": "St. Clement",
