@@ -2,10 +2,24 @@
   "pagination": {
     "totalPages": 1,
     "page": 1,
-    "totalItems": 9361,
+    "totalItems": 9363,
     "limit": 1000000
   },
   "results": [
+    {
+      "author": "Health and Care Jersey",
+      "publishDate": "2026-12-15",
+      "producer": "Health and Care Jersey",
+      "id": 9833,
+      "title": "Uptake of additional Annual Leave scheme across HCJ"
+    },
+    {
+      "author": "Health and Care Jersey",
+      "publishDate": "2026-12-15",
+      "producer": "Health and Care Jersey",
+      "id": 9832,
+      "title": "Visiting clinician clinic arrangements"
+    },
     {
       "author": "Cabinet Office",
       "publishDate": "2026-11-12",

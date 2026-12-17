@@ -1454,8 +1454,8 @@
     },
     {
       "name": "Jersey Lillie Tandoori",
-      "rating": 2,
-      "createdAt": "06/08/2026",
+      "rating": 4,
+      "createdAt": "02/12/2026",
       "address1": "Commercial Unit",
       "address2": "Westlyn",
       "address3": "St. Peter",
@@ -1823,8 +1823,8 @@
       "address2": "St. Martin",
       "address3": "St. Martin",
       "postCode": "JE3 6ET",
-      "latitude": 32.695698,
-      "longitude": -97.42393
+      "latitude": 49.217728,
+      "longitude": -2.051631
     },
     {
       "name": "Prince of Wales Hotel",
@@ -1977,8 +1977,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WT",
-      "latitude": 51.9094,
-      "longitude": -2.09
+      "latitude": 49.185226,
+      "longitude": -2.104861
     },
     {
       "name": "The Lido",
@@ -1999,8 +1999,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3RR",
-      "latitude": 50.82034,
-      "longitude": -0.13488
+      "latitude": 49.184035,
+      "longitude": -2.107455
     },
     {
       "name": "General Hospital (HCS Catering)",
@@ -2010,8 +2010,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3QR",
-      "latitude": 50.827132,
-      "longitude": -0.136971
+      "latitude": 49.187144,
+      "longitude": -2.111804
     },
     {
       "name": "The Spice of Life",
@@ -2153,8 +2153,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18573,
+      "longitude": -2.104436
     },
     {
       "name": "Cafe Connect, Highlands College",
@@ -2164,8 +2164,8 @@
       "address2": "College HIll",
       "address3": "St. Saviour",
       "postCode": "JE4 9QA",
-      "latitude": 49.194897,
-      "longitude": -2.090318
+      "latitude": 49.183674,
+      "longitude": -2.097269
     },
     {
       "name": "Highlands Care Home",
@@ -2175,8 +2175,8 @@
       "address2": "St Saviour",
       "address3": "St. Saviour",
       "postCode": "JE2 7LJ",
-      "latitude": 49.213586,
-      "longitude": -2.036363
+      "latitude": 49.192936,
+      "longitude": -2.089218
     },
     {
       "name": "Donnas Cake Decorating Supplies",
@@ -2186,8 +2186,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18573,
+      "longitude": -2.104436
     },
     {
       "name": "Shuga Coffee",
@@ -2274,8 +2274,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": null,
-      "latitude": 50.872166,
-      "longitude": -0.004563
+      "latitude": 49.192407,
+      "longitude": -2.106488
     },
     {
       "name": "Fieldview",
@@ -2329,8 +2329,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3NN",
-      "latitude": 51.687098,
-      "longitude": -0.003421
+      "latitude": 49.183659,
+      "longitude": -2.106247
     },
     {
       "name": "Homefields Farm Shop",
@@ -2417,8 +2417,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4PB",
-      "latitude": 51.633853,
-      "longitude": -0.05352
+      "latitude": 49.17898,
+      "longitude": -2.099738
     },
     {
       "name": "Rozel Camp Park",
@@ -2474,17 +2474,6 @@
       "postCode": "JE3 1NG",
       "latitude": 49.221847,
       "longitude": -2.141663
-    },
-    {
-      "name": "The Taste, Broad Street",
-      "rating": 4,
-      "createdAt": "28/06/2024",
-      "address1": "16 Broad Street",
-      "address2": "St. Helier",
-      "address3": "St. Helier",
-      "postCode": "JE2 3RR",
-      "latitude": 50.82083,
-      "longitude": -0.13476
     },
     {
       "name": "Columbus Street Corner Shop",
@@ -2703,8 +2692,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3RF",
-      "latitude": 51.50351,
-      "longitude": -0.09211
+      "latitude": 49.18621,
+      "longitude": -2.10649
     },
     {
       "name": "Chloe Bowler",
@@ -2769,8 +2758,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WA",
-      "latitude": 51.48976,
-      "longitude": -0.16152
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "Cock & Bottle Public House",
@@ -2780,8 +2769,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WA",
-      "latitude": 39.61592,
-      "longitude": -75.081406
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "Age Concern (Events)",
@@ -2857,8 +2846,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4NJ",
-      "latitude": 52.472531,
-      "longitude": -0.080941
+      "latitude": 49.196097,
+      "longitude": -2.099413
     },
     {
       "name": "St. Brelade Bowls Club",
@@ -2901,8 +2890,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3TE",
-      "latitude": 51.51714,
-      "longitude": -0.07955
+      "latitude": 49.186073,
+      "longitude": -2.10612
     },
     {
       "name": "Marks & Spencer - St John",
@@ -2978,8 +2967,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18662,
+      "longitude": -2.10421
     },
     {
       "name": "Dandy",
@@ -3132,8 +3121,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4SU",
-      "latitude": 52.47117,
-      "longitude": -0.92026
+      "latitude": 49.18713,
+      "longitude": -2.10249
     },
     {
       "name": "Little Squirrels Nursery",
@@ -3253,8 +3242,8 @@
       "address2": "St. Brelade",
       "address3": "St. Brelade",
       "postCode": "JE3 8NG",
-      "latitude": 49.188669,
-      "longitude": -2.21175
+      "latitude": 49.193024,
+      "longitude": -2.199614
     },
     {
       "name": "Café Louise",
@@ -3352,8 +3341,8 @@
       "address2": "La Rue du Temple",
       "address3": "St. John",
       "postCode": "JE3 4BJ",
-      "latitude": 49.246555,
-      "longitude": -2.134973
+      "latitude": 49.246451,
+      "longitude": -2.138041
     },
     {
       "name": "The Royal British Legion",
@@ -3374,8 +3363,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4UG",
-      "latitude": 52.056187,
-      "longitude": -0.01908
+      "latitude": 49.178722,
+      "longitude": -2.104437
     },
     {
       "name": "Forum Wine Bar",
@@ -3462,8 +3451,8 @@
       "address2": "St. Brelade",
       "address3": "St. Brelade",
       "postCode": "JE3 8GQ",
-      "latitude": 49.188669,
-      "longitude": -2.21175
+      "latitude": 49.193024,
+      "longitude": -2.199614
     },
     {
       "name": "Acorn Nursery",
@@ -3583,8 +3572,8 @@
       "address2": "St. Clement",
       "address3": "St. Clement",
       "postCode": "JE2 6TG",
-      "latitude": 52.404692,
-      "longitude": -0.081619
+      "latitude": 49.169796,
+      "longitude": -2.084149
     },
     {
       "name": "Glanville Residential Home",
@@ -3616,8 +3605,8 @@
       "address2": "St. Saviour",
       "address3": "St. Saviour",
       "postCode": "JE2 7LD",
-      "latitude": 51.787534,
-      "longitude": 0.00034
+      "latitude": 49.190451,
+      "longitude": -2.100316
     },
     {
       "name": "Grainville Tennis Club",
@@ -3671,8 +3660,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3QZ",
-      "latitude": 51.58114,
-      "longitude": -0.03351
+      "latitude": 49.183256,
+      "longitude": -2.100232
     },
     {
       "name": "Big J Take Away",
@@ -3715,8 +3704,8 @@
       "address2": "St. Clement",
       "address3": "St. Clement",
       "postCode": "JE2 6TG",
-      "latitude": 52.404692,
-      "longitude": -0.081619
+      "latitude": 49.169796,
+      "longitude": -2.084149
     },
     {
       "name": "Jack and Diana's Food Stall",
@@ -3748,8 +3737,8 @@
       "address2": "West Hill",
       "address3": "St. Helier",
       "postCode": "JE2 3HB",
-      "latitude": 49.198583,
-      "longitude": -2.119622
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "The Sir George Carteret",
@@ -3924,8 +3913,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WQ",
-      "latitude": 51.10945,
-      "longitude": -1.0479
+      "latitude": 49.185987,
+      "longitude": -2.103278
     },
     {
       "name": "Radisson Blu Waterfront Hotel",
@@ -3990,8 +3979,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE4 8NN",
-      "latitude": 51.50046,
-      "longitude": -0.38319
+      "latitude": 49.18445,
+      "longitude": -2.106843
     },
     {
       "name": "First Stop Coffee Shop & Restaurant",
@@ -4018,7 +4007,7 @@
     {
       "name": "D'Auvergne School (Breakfast Club & Nursery)",
       "rating": 3,
-      "createdAt": "01/03/2023",
+      "createdAt": "24/11/2026",
       "address1": "D'Auvergne School",
       "address2": "La Pouquelaye",
       "address3": "St. Helier",
@@ -4111,8 +4100,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4UH",
-      "latitude": 52.056187,
-      "longitude": -0.01908
+      "latitude": 49.178722,
+      "longitude": -2.104437
     },
     {
       "name": "Horse & Hound",
@@ -4177,8 +4166,8 @@
       "address2": "Le Mont de Gouray",
       "address3": "St. Martin",
       "postCode": "JE3 6ET",
-      "latitude": 49.199235,
-      "longitude": -2.026424
+      "latitude": 49.217728,
+      "longitude": -2.051631
     },
     {
       "name": "The Kings Bar",
@@ -4188,8 +4177,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3NP",
-      "latitude": 49.18351,
-      "longitude": -2.1072
+      "latitude": 49.183866,
+      "longitude": -2.107524
     },
     {
       "name": "Partners Restaurant",
@@ -4309,8 +4298,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4SU",
-      "latitude": 51.527311,
-      "longitude": -0.091304
+      "latitude": 49.185462,
+      "longitude": -2.102357
     },
     {
       "name": "The Organic Shop",
@@ -4386,8 +4375,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18573,
+      "longitude": -2.104436
     },
     {
       "name": "Brunch Cafe",
@@ -4419,8 +4408,8 @@
       "address2": "5-6 West Centre",
       "address3": "St. Helier",
       "postCode": "JE2 4ST",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.1922,
+      "longitude": -2.10253
     },
     {
       "name": "Relish Delicatessen",
@@ -4540,8 +4529,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3RR",
-      "latitude": 50.82025,
-      "longitude": -0.1349
+      "latitude": 49.184035,
+      "longitude": -2.107455
     },
     {
       "name": "Blacks",
@@ -4551,8 +4540,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WF",
-      "latitude": 40.633278,
-      "longitude": -74.379758
+      "latitude": 49.18445,
+      "longitude": -2.106843
     },
     {
       "name": "Melting Pot",
@@ -4584,8 +4573,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WE",
-      "latitude": 51.49192,
-      "longitude": -0.23339
+      "latitude": 49.18449,
+      "longitude": -2.10703
     },
     {
       "name": "St. Luke's School Nursery",
@@ -4628,8 +4617,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WE",
-      "latitude": 51.49219,
-      "longitude": -0.23332
+      "latitude": 49.1848,
+      "longitude": -2.10823
     },
     {
       "name": "Gradees Ltd",
@@ -4771,8 +4760,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3QP",
-      "latitude": 51.12115,
-      "longitude": -0.18085
+      "latitude": 49.18728,
+      "longitude": -2.11082
     },
     {
       "name": "Plat Douet School",
@@ -4826,8 +4815,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4ST",
-      "latitude": 52.47135,
-      "longitude": -0.91779
+      "latitude": 49.18513,
+      "longitude": -2.102465
     },
     {
       "name": "Island's Choice Bakery",
@@ -4870,8 +4859,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": null,
-      "latitude": 51.49414,
-      "longitude": -0.21214
+      "latitude": 49.186326,
+      "longitude": -2.102542
     },
     {
       "name": "Lazin Lizard",
@@ -4887,7 +4876,7 @@
     {
       "name": "Caffe Ristorante Italia",
       "rating": 4,
-      "createdAt": "07/08/2022",
+      "createdAt": "25/11/2026",
       "address1": "4-6 Colomberie Court",
       "address2": "La Colomberie",
       "address3": "St. Helier",
@@ -4947,8 +4936,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": null,
-      "latitude": 51.51728,
-      "longitude": -0.07947
+      "latitude": 49.186648,
+      "longitude": -2.10586
     },
     {
       "name": "The Jersey Grazing Co",
@@ -5299,8 +5288,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WD",
-      "latitude": 50.72507,
-      "longitude": -3.53281
+      "latitude": 49.18398,
+      "longitude": -2.103946
     },
     {
       "name": "Jersey Cheshire Home",
@@ -5354,8 +5343,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WD",
-      "latitude": 51.06054,
-      "longitude": -0.32259
+      "latitude": 49.183715,
+      "longitude": -2.10305
     },
     {
       "name": "Millennium Kiosk",
@@ -5574,8 +5563,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4QR",
-      "latitude": 51.5123,
-      "longitude": -0.14494
+      "latitude": 49.183804,
+      "longitude": -2.098851
     },
     {
       "name": "Les Charrières Nursing Home",
@@ -5743,17 +5732,6 @@
       "longitude": null
     },
     {
-      "name": "The Harbour Gallery Jersey",
-      "rating": 5,
-      "createdAt": "02/10/2023",
-      "address1": "19 Commercial Buildings",
-      "address2": "St. Helier",
-      "address3": "St. Helier",
-      "postCode": "JE2 3NB",
-      "latitude": 49.1805,
-      "longitude": -2.10891
-    },
-    {
       "name": "2 Tasty",
       "rating": 5,
       "createdAt": "28/04/2025",
@@ -5772,8 +5750,8 @@
       "address2": "New North Quay",
       "address3": "St. Helier",
       "postCode": "JE2 3ND",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.180059,
+      "longitude": -2.110647
     },
     {
       "name": "Petchi",
@@ -5884,17 +5862,6 @@
       "postCode": "JE2 4QA",
       "latitude": 49.182203,
       "longitude": -2.101044
-    },
-    {
-      "name": "The Taste, Sand Street",
-      "rating": 4,
-      "createdAt": "28/07/2022",
-      "address1": "Trojan House",
-      "address2": "20 Sand Street",
-      "address3": "St. Helier",
-      "postCode": "JE2 3QF",
-      "latitude": 49.18552,
-      "longitude": -2.1106
     },
     {
       "name": "Domino's Pizza",
@@ -6064,7 +6031,7 @@
     {
       "name": "St. Peter's Youth Club",
       "rating": 3,
-      "createdAt": "22/09/2023",
+      "createdAt": "25/11/2026",
       "address1": "St. Peters Youth & Community Centre",
       "address2": "Rue des Fosses",
       "address3": "St. Peter",
@@ -6256,8 +6223,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4ST",
-      "latitude": 51.75164,
-      "longitude": -1.24034
+      "latitude": 49.18464,
+      "longitude": -2.10267
     },
     {
       "name": "Tuk Tuk, Cafe du Port",
@@ -6520,8 +6487,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4RW",
-      "latitude": 47.64055,
-      "longitude": 6.841981
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "Franklyn Guest House",
@@ -6531,8 +6498,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4GJ",
-      "latitude": 49.1867,
-      "longitude": -2.09747
+      "latitude": 49.18497,
+      "longitude": -2.09885
     },
     {
       "name": "Jersey College for Girls",
@@ -6575,8 +6542,8 @@
       "address2": "La Route des Quennevais",
       "address3": "St. Brelade",
       "postCode": "JE3 8FX",
-      "latitude": 49.18325,
-      "longitude": -2.17563
+      "latitude": 49.19238,
+      "longitude": -2.20066
     },
     {
       "name": "St Aubin Methodist Church",
@@ -6663,8 +6630,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WF",
-      "latitude": 51.126305,
-      "longitude": -0.009127
+      "latitude": 49.18445,
+      "longitude": -2.106843
     },
     {
       "name": "Co-op Fresh Food Grande Marche",
@@ -6740,8 +6707,8 @@
       "address2": "St. Brelade",
       "address3": "St. Brelade",
       "postCode": "JE3 8DA",
-      "latitude": 49.188669,
-      "longitude": -2.21175
+      "latitude": 49.193024,
+      "longitude": -2.199614
     },
     {
       "name": "The Log Cabin",
@@ -6905,8 +6872,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WA",
-      "latitude": 51.48978,
-      "longitude": -0.16157
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "Beuvelande Campsite",
@@ -6927,8 +6894,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4SU",
-      "latitude": 52.47095,
-      "longitude": -0.91939
+      "latitude": 49.186984,
+      "longitude": -2.102479
     },
     {
       "name": "Infusion by Tiffin",
@@ -6938,8 +6905,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE4 8NN",
-      "latitude": 51.50046,
-      "longitude": -0.38319
+      "latitude": 49.18445,
+      "longitude": -2.106843
     },
     {
       "name": "Raw",
@@ -6982,8 +6949,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WF",
-      "latitude": 40.633237,
-      "longitude": -74.379851
+      "latitude": 49.18445,
+      "longitude": -2.106843
     },
     {
       "name": "St John's Village Store",
@@ -7092,8 +7059,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3QL",
-      "latitude": 51.49801,
-      "longitude": -0.15053
+      "latitude": 49.186079,
+      "longitude": -2.112199
     },
     {
       "name": "Two Brands",
@@ -7103,8 +7070,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WY",
-      "latitude": 52.3018,
-      "longitude": -0.00411
+      "latitude": 49.184763,
+      "longitude": -2.103724
     },
     {
       "name": "Oasis Cafe",
@@ -7125,8 +7092,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WQ",
-      "latitude": 51.10974,
-      "longitude": -1.04845
+      "latitude": 49.185987,
+      "longitude": -2.103278
     },
     {
       "name": "Green Island Village Store",
@@ -7158,8 +7125,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4UA",
-      "latitude": 52.3436,
-      "longitude": -0.53539
+      "latitude": 49.187923,
+      "longitude": -2.104026
     },
     {
       "name": "The Pavilion",
@@ -7477,8 +7444,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3QL",
-      "latitude": 51.49797,
-      "longitude": -0.15083
+      "latitude": 49.186079,
+      "longitude": -2.112199
     },
     {
       "name": "La Cote Distillery",
@@ -7631,8 +7598,8 @@
       "address2": "La Vallée de St. Pierre",
       "address3": "St. Peter",
       "postCode": "JE3 7EG",
-      "latitude": 49.21283,
-      "longitude": -2.18372
+      "latitude": 49.20869,
+      "longitude": -2.160877
     },
     {
       "name": "Morrisons Daily (Grouville)",
@@ -7862,8 +7829,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18573,
+      "longitude": -2.104436
     },
     {
       "name": "Domingos Food Truck",
@@ -8313,8 +8280,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.19229,
-      "longitude": -2.10276
+      "latitude": 49.185429,
+      "longitude": -2.104518
     },
     {
       "name": "Soft Spot Gelato",
@@ -8522,8 +8489,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3YJ",
-      "latitude": 51.83651,
-      "longitude": -0.4619
+      "latitude": 49.190293,
+      "longitude": -2.106656
     },
     {
       "name": "The White Horse Inn",
@@ -8544,8 +8511,8 @@
       "address2": "La Brecque du Nord",
       "address3": "Trinity",
       "postCode": "JE3 5BN",
-      "latitude": 49.237203,
-      "longitude": -2.045847
+      "latitude": 49.234493,
+      "longitude": -2.092927
     },
     {
       "name": "Mornington Hotel",
@@ -8610,8 +8577,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18573,
+      "longitude": -2.104436
     },
     {
       "name": "Aquila Road Stores",
@@ -8918,8 +8885,8 @@
       "address2": "St. Brelade",
       "address3": "St. Brelade",
       "postCode": "JE3 8AD",
-      "latitude": 49.184793,
-      "longitude": -2.169096
+      "latitude": 49.193024,
+      "longitude": -2.199614
     },
     {
       "name": "The Kiosk",
@@ -8940,8 +8907,8 @@
       "address2": "St. Brelade",
       "address3": "St. Brelade",
       "postCode": "JE3 8AD",
-      "latitude": 49.184793,
-      "longitude": -2.169096
+      "latitude": 49.193024,
+      "longitude": -2.199614
     },
     {
       "name": "Old Smugglers Inn Public House",
@@ -8962,8 +8929,8 @@
       "address2": "Le Mont Félard",
       "address3": "St. Lawrence",
       "postCode": "JE3 1JA",
-      "latitude": 49.202693,
-      "longitude": -2.139063
+      "latitude": 49.214912,
+      "longitude": -2.141689
     },
     {
       "name": "Tivoli Tavern",
@@ -8973,8 +8940,8 @@
       "address2": "St. Saviour",
       "address3": "St. Saviour",
       "postCode": "JE2 6QG",
-      "latitude": 51.594328,
-      "longitude": -0.006992
+      "latitude": 49.177034,
+      "longitude": -2.088613
     },
     {
       "name": "Y-Not Cafe",
@@ -8984,8 +8951,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4WT",
-      "latitude": 51.90985,
-      "longitude": -2.0901
+      "latitude": 49.185226,
+      "longitude": -2.104861
     },
     {
       "name": "The Royal Yacht Hotel",
@@ -9039,8 +9006,8 @@
       "address2": "St. Brelade",
       "address3": "St. Brelade",
       "postCode": "JE3 8GQ",
-      "latitude": 49.188669,
-      "longitude": -2.21175
+      "latitude": 49.193024,
+      "longitude": -2.199614
     },
     {
       "name": "Eurostore Fox",
@@ -9160,8 +9127,8 @@
       "address2": "St. Brelade",
       "address3": "St. Brelade",
       "postCode": "JE3 8LN",
-      "latitude": 49.188669,
-      "longitude": -2.21175
+      "latitude": 49.193024,
+      "longitude": -2.199614
     },
     {
       "name": "Maison La Mare",
@@ -9173,17 +9140,6 @@
       "postCode": "JE2 4WF",
       "latitude": 49.18438,
       "longitude": -2.10637
-    },
-    {
-      "name": "The Taste, La Colomberie",
-      "rating": 4,
-      "createdAt": "21/07/2022",
-      "address1": "35 La Colomberie",
-      "address2": "St. Helier",
-      "address3": "St. Helier",
-      "postCode": "JE2 4QB",
-      "latitude": 49.18249,
-      "longitude": -2.10137
     },
     {
       "name": "The Ugly Oyster (Events Trailer)",
@@ -9314,8 +9270,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 4SW",
-      "latitude": 51.71621,
-      "longitude": -3.23296
+      "latitude": 49.185951,
+      "longitude": -2.101493
     },
     {
       "name": "Dino (Events)",
@@ -9391,8 +9347,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3QL",
-      "latitude": 51.49788,
-      "longitude": -0.15087
+      "latitude": 49.186079,
+      "longitude": -2.112199
     },
     {
       "name": "Little Gem Beach Cafe",
@@ -9655,8 +9611,8 @@
       "address2": "Providence Street",
       "address3": "St. Helier",
       "postCode": "JE2 4FE",
-      "latitude": 49.18603,
-      "longitude": -2.101032
+      "latitude": 49.185665,
+      "longitude": -2.110228
     },
     {
       "name": "Jsy Party Room",
@@ -9864,8 +9820,8 @@
       "address2": "Gorey Village Main Road",
       "address3": "Grouville",
       "postCode": "JE3 9EP",
-      "latitude": 49.18404,
-      "longitude": -2.051683
+      "latitude": 51.824316,
+      "longitude": -0.12655
     },
     {
       "name": "Morrisons Daily, Colomberie",
@@ -10524,8 +10480,8 @@
       "address2": "Le Mont de Gouray",
       "address3": "St. Martin",
       "postCode": "JE3 6ET",
-      "latitude": 49.217728,
-      "longitude": -2.051631
+      "latitude": 51.24118,
+      "longitude": -2.38865
     },
     {
       "name": "St Catherine's Bunker",
@@ -10579,8 +10535,8 @@
       "address2": "Bagatelle Road",
       "address3": "St. Saviour",
       "postCode": "JE2 7TP",
-      "latitude": 49.193129,
-      "longitude": -2.084875
+      "latitude": 49.19476,
+      "longitude": -2.08505
     },
     {
       "name": "1823 Cellar, Central Market",
@@ -11063,8 +11019,8 @@
       "address2": "Le Mont Au Roux",
       "address3": "St. Brelade",
       "postCode": "JE3 8BD",
-      "latitude": 49.193024,
-      "longitude": -2.199614
+      "latitude": 49.193635,
+      "longitude": -2.172334
     },
     {
       "name": "Yeu's Bakes",
