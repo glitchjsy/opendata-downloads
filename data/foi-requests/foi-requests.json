@@ -2,10 +2,24 @@
   "pagination": {
     "totalPages": 1,
     "page": 1,
-    "totalItems": 9363,
+    "totalItems": 9365,
     "limit": 1000000
   },
   "results": [
+    {
+      "author": "Health and Care Jersey",
+      "publishDate": "2026-12-16",
+      "producer": "Health and Care Jersey",
+      "id": 9835,
+      "title": "Cannabis exports January to June 2026"
+    },
+    {
+      "author": "Health and Care Jersey",
+      "publishDate": "2026-12-16",
+      "producer": "Health and Care Jersey",
+      "id": 9834,
+      "title": "Medicinal cannabis imports January - June 2026"
+    },
     {
       "author": "Health and Care Jersey",
       "publishDate": "2026-12-15",
