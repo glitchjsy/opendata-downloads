@@ -173,8 +173,8 @@
       "address2": "Halkett Place",
       "address3": "St. Helier",
       "postCode": "JE2 4WL",
-      "latitude": 49.185665,
-      "longitude": -2.110228
+      "latitude": 49.18653,
+      "longitude": -2.10423
     },
     {
       "name": "Burger Project",
@@ -272,8 +272,8 @@
       "address2": "Le Mont de la Greve de Lecq",
       "address3": "St. Ouen",
       "postCode": "JE3 2DT",
-      "latitude": 39.756511,
-      "longitude": -74.109494
+      "latitude": 39.83772,
+      "longitude": -74.210424
     },
     {
       "name": "Pablo's Jersey Ltd",
@@ -888,8 +888,8 @@
       "address2": "4",
       "address3": "St. Helier",
       "postCode": "JE2 3PD",
-      "latitude": 49.19225,
-      "longitude": -2.10251
+      "latitude": -26.704392,
+      "longitude": 153.117989
     },
     {
       "name": "St John's Hotel",
@@ -899,8 +899,8 @@
       "address2": "La Rue de la Mare Ballam",
       "address3": "St. John",
       "postCode": "JE3 4EJ",
-      "latitude": 49.232167,
-      "longitude": -0.192676
+      "latitude": 49.227283,
+      "longitude": -2.147582
     },
     {
       "name": "Salt",
@@ -1504,8 +1504,8 @@
       "address2": "St. Helier",
       "address3": "St. Helier",
       "postCode": "JE2 3QR",
-      "latitude": 49.18714,
-      "longitude": -2.1118
+      "latitude": 49.186736,
+      "longitude": -2.112832
     },
     {
       "name": "Co-Op Locale - Grouville",
@@ -2012,17 +2012,6 @@
       "postCode": "JE2 3QR",
       "latitude": 49.187144,
       "longitude": -2.111804
-    },
-    {
-      "name": "The Spice of Life",
-      "rating": 5,
-      "createdAt": "15/02/2024",
-      "address1": "12 Sand Street",
-      "address2": "St. Helier",
-      "address3": "St. Helier",
-      "postCode": "JE2 3QF",
-      "latitude": 49.1854,
-      "longitude": -2.11026
     },
     {
       "name": "Fox & Thistle",
@@ -4853,8 +4842,8 @@
     },
     {
       "name": "Momentum Cafe & Grocery Stores",
-      "rating": 4,
-      "createdAt": "27/09/2023",
+      "rating": 5,
+      "createdAt": "23/11/2026",
       "address1": "2-3 Minden Street",
       "address2": "St. Helier",
       "address3": "St. Helier",
@@ -7999,8 +7988,8 @@
     },
     {
       "name": "The Village Preschool",
-      "rating": 4,
-      "createdAt": "20/07/2023",
+      "rating": 5,
+      "createdAt": "24/11/2026",
       "address1": "St Peters Youth and Community Centre",
       "address2": "Rue des Fosses",
       "address3": "St. Peter",

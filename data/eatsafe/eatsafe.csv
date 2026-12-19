@@ -14,7 +14,7 @@ Flavours of Madeira,4,11/04/2024,6  Cheapside,,St. Helier,JE2 3PG,49.18876,-2.11
 Mange Tout (York Street),5,31/05/2024,12  York Street,,St. Helier,JE2 3RQ,49.18583,-2.1095
 The Slip Bistro and Grill,4,16/07/2024,La Haule Slip,La Neuve Route,St. Brelade,JE3 8BS,49.189827,-2.168792
 El Gato Gordo,5,01/08/2024,Unit 11a,Liberty Wharf,St. Helier,JE2 3NY,49.182947,-2.107884
-Dough Jersey Limited,4,07/08/2024,90 Central Market,Halkett Place,St. Helier,JE2 4WL,49.185665,-2.110228
+Dough Jersey Limited,4,07/08/2024,90 Central Market,Halkett Place,St. Helier,JE2 4WL,49.18653,-2.10423
 Burger Project,5,02/05/2026,,,,,,
 Le Geyt Day Centre,4,15/04/2024,Le Geyt Centre,La Grande Route de St. Martin,St. Saviour,JE2 7GS,49.199905,-2.078274
 1TREEFOODS,3,21/05/2025,,,,,,
@@ -23,7 +23,7 @@ Kaffe Kitchen,5,05/07/2024,15  La Rue Sinnatt,Rue Des Pres Trading Estate,St. Sa
 Trinity Local Store,5,02/09/2026,La Rue ès Picots,,Trinity,JE3 5JX,49.232969,-2.086812
 "Rozel Tea Room & Love Cake, Samares Manor",4,02/04/2024,Samares Manor,La Grande Route de St. Clément,St. Clement,JE2 6QW,49.171828,-2.064751
 Sweet Humble Pies,4,07/11/2025,,,,,,
-Moulin de Lecq,4,22/05/2024,Le Moulin de Lecq,Le Mont de la Greve de Lecq,St. Ouen,JE3 2DT,39.756511,-74.109494
+Moulin de Lecq,4,22/05/2024,Le Moulin de Lecq,Le Mont de la Greve de Lecq,St. Ouen,JE3 2DT,39.83772,-74.210424
 Pablo's Jersey Ltd,5,28/05/2025,Unit 7 Horizon West,The Waterfront,St. Helier,JE2 3WF,49.185665,-2.110228
 Sapori Ltd,5,18/03/2026,"Unit 4, Eagle House Shops",31  La Colomberie,St. Helier,JE2 4QB,49.18272,-2.10163
 The Hen House,5,01/07/2026,,,,,,
@@ -79,8 +79,8 @@ Spearmel Stores,3,27/02/2026,21½  Belmont Road,,St. Helier,JE2 4SA,49.186798,-2
 Vienna Bakery Ltd,5,10/07/2024,Vienna Bakery,25   29 Central Market,St. Helier,JE2 4WL,49.185665,-2.110228
 Normans Limited,5,19/01/2026,Normans Ltd,10 & 24,St. Helier,JE1 1BU,49.185665,-2.110228
 Gloster Vaults,5,25/07/2022,The Gloster Vaults,Gloucester Street,St. Helier,JE2 3QR,49.187144,-2.111804
-The New Park Hotel,4,19/02/2019,New Park Hotel,4,St. Helier,JE2 3PD,49.19225,-2.10251
-St John's Hotel,3,14/10/2026,St. John's Inn,La Rue de la Mare Ballam,St. John,JE3 4EJ,49.232167,-0.192676
+The New Park Hotel,4,19/02/2019,New Park Hotel,4,St. Helier,JE2 3PD,-26.704392,153.117989
+St John's Hotel,3,14/10/2026,St. John's Inn,La Rue de la Mare Ballam,St. John,JE3 4EJ,49.227283,-2.147582
 Salt,5,08/09/2026,La Route de la Baie,,JE3 8EF,,48.132118,-64.988816
 The Office,5,21/08/2023,Hope Street,,St Helier,JE2 3NS,49.183207,-2.107488
 Luma Cafe,2,30/06/2026,25  Halkett Street,,St. Helier,JE2 4WJ,49.18504,-2.10338
@@ -135,7 +135,7 @@ Jersey Lillie Tandoori,4,02/12/2026,Commercial Unit,Westlyn,St. Peter,JE3 7BR,38
 Mans Garden,2,01/04/2026,Man's Garden,Sandybrook Lane,St. Lawrence,JE3 1LJ,49.202179,-2.155597
 Thyme Out (HCS Catering),4,25/02/2025,General Hospital,Gloucester Street,St. Helier,JE2 3QR,49.187144,-2.111804
 Victor Hugo Wines,5,12/02/2025,Longueville Business Centre,Longueville Road,St. Saviour,JE2 7SA,49.183385,-2.078407
-Abilio's,4,04/03/2025,37a Gloucester Street,St. Helier,St. Helier,JE2 3QR,49.18714,-2.1118
+Abilio's,4,04/03/2025,37a Gloucester Street,St. Helier,St. Helier,JE2 3QR,49.186736,-2.112832
 Co-Op Locale - Grouville,5,05/09/2022,Retail Unit,La Rue à Don,Grouville,JE3 9DX,49.188577,-2.040517
 Timmy's Hard Rocque Cafe,4,21/02/2025,La Rocque Harbour,La Grande Route des Sablons,Grouville,JE3 9BB,49.176538,-2.032492
 Mira Restaurant,3,03/05/2024,Mira,9-11  Burrard Street,St. Helier,JE2 4WS,49.186037,-2.104783
@@ -182,7 +182,6 @@ The Cabana,4,07/09/2026,11-11a Waterloo Street,St. Helier,St. Helier,JE2 4WT,49.
 The Lido,5,25/07/2025,Havre des Pas Bathing Pool,Havre des Pas,St. Helier,,49.176919,-2.102792
 Vinifera,5,28/06/2024,4 Broad Street,St. Helier,St. Helier,JE2 3RR,49.184035,-2.107455
 General Hospital (HCS Catering),4,04/09/2025,Gloucester Street,St. Helier,St. Helier,JE2 3QR,49.187144,-2.111804
-The Spice of Life,5,15/02/2024,12 Sand Street,St. Helier,St. Helier,JE2 3QF,49.1854,-2.11026
 Fox & Thistle,5,11/05/2026,14½,Queen Street,St. Helier,JE2 4WD,49.18398,-2.103946
 Liberation Square Kiosk,4,21/08/2023,,,,,,
 El Tico Cafe,4,04/04/2024,La Grande Route Des Mielles,St. Peter,St. Peter,JE3 7FN,49.214849,-2.224828
@@ -440,7 +439,7 @@ Krafty J's,5,04/04/2024,40 Bath Street,St. Helier,St. Helier,JE2 4ST,49.18513,-2
 Island's Choice Bakery,2,02/09/2025,Unit A,First Tower Business Park,St. Helier,JE2 4ZJ,49.185665,-2.110228
 United Foods Limited,5,13/07/2022,Centrestore,La Route de la Trinité,Jersey,JE3 5JP,49.216634,-2.096009
 Dolphin Cottage,5,19/06/2025,,,,,,
-Momentum Cafe & Grocery Stores,4,27/09/2023,2-3 Minden Street,St. Helier,St. Helier,,49.186326,-2.102542
+Momentum Cafe & Grocery Stores,5,23/11/2026,2-3 Minden Street,St. Helier,St. Helier,,49.186326,-2.102542
 Lazin Lizard,5,02/08/2024,Restaurant,Le Mont les Vaux,St. Brelade,JE3 8AA,49.188065,-2.175542
 Caffe Ristorante Italia,4,25/11/2026,4-6 Colomberie Court,La Colomberie,St. Helier,JE2 4QB,49.18226,-2.10111
 Eurest (Canteen),5,14/06/2023,HSBC House,58-59 Esplanade,St. Helier,JE2 3QB,49.184776,-2.111966
@@ -726,7 +725,7 @@ Longueville Golf Range,5,17/07/2024,La Rue des Prés,St. Saviour,St. Saviour,JE2
 Cooper & Co - IFC 5,5,10/06/2025,Ground Floor - Unit 2,IFC 5,St. Helier,JE2 3BY,49.185665,-2.110228
 Le Petit Bosquet Care Home,5,24/05/2024,Le Petit Bosquet,La Rue De Haut,St. Lawrence,JE3 1JZ,49.200793,-2.142924
 Almorah Hotel,5,01/05/2025,Almorah Hotel,1  Almorah Crescent,St. Helier,JE2 3GU,49.194873,-2.106891
-The Village Preschool,4,20/07/2023,St Peters Youth and Community Centre,Rue des Fosses,St. Peter,JE3 7AH,49.211777,-2.182927
+The Village Preschool,5,24/11/2026,St Peters Youth and Community Centre,Rue des Fosses,St. Peter,JE3 7AH,49.211777,-2.182927
 The Bass and Lobster,3,04/11/2026,The Bass & Lobster Foodhouse,La Route de la Cote,St. Martin,JE3 6EU,49.206907,-2.022287
 Snow Hill Deli,3,30/07/2024,Snow Hill Deli,49  Hill Street,St. Helier,JE2 4UA,49.187923,-2.104026
 Bellagio Bar,4,02/06/2023,8 Charing Cross,St. Helier,St. Helier,JE2 3RP,49.18517,-2.10943
