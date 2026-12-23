@@ -366,7 +366,7 @@
     {
       "name": "Andy's Artisan Bakery",
       "rating": 5,
-      "createdAt": "08/04/2024",
+      "createdAt": "30/11/2026",
       "address1": null,
       "address2": null,
       "address3": null,
@@ -426,8 +426,8 @@
       "address2": "La Route des Quennevais",
       "address3": "St. Brelade",
       "postCode": "JE3 8FX",
-      "latitude": 49.18316,
-      "longitude": -2.176
+      "latitude": 49.19272,
+      "longitude": -2.20065
     },
     {
       "name": "Alma Sana Noursh",
@@ -1290,7 +1290,7 @@
     {
       "name": "Cineworld",
       "rating": 5,
-      "createdAt": "01/07/2022",
+      "createdAt": "30/11/2026",
       "address1": "Cineworld",
       "address2": "La Rue De L'Etau",
       "address3": "St. Helier",
@@ -2137,7 +2137,7 @@
     {
       "name": "Molloy's Market Fruit & Veg Ltd",
       "rating": 5,
-      "createdAt": "13/07/2023",
+      "createdAt": "30/11/2026",
       "address1": "114-116 Central Market",
       "address2": "Halkett Place",
       "address3": "St. Helier",
@@ -3204,7 +3204,7 @@
     {
       "name": "La Boutique Normande",
       "rating": 5,
-      "createdAt": "26/01/2023",
+      "createdAt": "30/11/2026",
       "address1": "71 Halkett Place",
       "address2": "St. Helier",
       "address3": "St. Helier",
@@ -3875,7 +3875,7 @@
     {
       "name": "Cleveland Stores",
       "rating": 5,
-      "createdAt": "30/05/2022",
+      "createdAt": "30/11/2026",
       "address1": "2-3 Dicq Corner",
       "address2": "St Clements Road",
       "address3": "St. Saviour",
@@ -4381,7 +4381,7 @@
     {
       "name": "Luxury Jersey Ice Cream Van",
       "rating": 5,
-      "createdAt": "30/05/2023",
+      "createdAt": "30/11/2026",
       "address1": null,
       "address2": null,
       "address3": null,
@@ -4447,7 +4447,7 @@
     {
       "name": "Nutrigums Limited",
       "rating": 5,
-      "createdAt": "08/12/2023",
+      "createdAt": "30/11/2026",
       "address1": "Suite 13",
       "address2": "Bourne House",
       "address3": "St. Helier",
@@ -4524,7 +4524,7 @@
     {
       "name": "Blacks",
       "rating": 5,
-      "createdAt": "04/08/2023",
+      "createdAt": "30/11/2026",
       "address1": "29-31 King Street",
       "address2": "St. Helier",
       "address3": "St. Helier",
@@ -4808,17 +4808,6 @@
       "longitude": -2.102465
     },
     {
-      "name": "Island's Choice Bakery",
-      "rating": 2,
-      "createdAt": "02/09/2025",
-      "address1": "Unit A",
-      "address2": "First Tower Business Park",
-      "address3": "St. Helier",
-      "postCode": "JE2 4ZJ",
-      "latitude": 49.185665,
-      "longitude": -2.110228
-    },
-    {
       "name": "United Foods Limited",
       "rating": 5,
       "createdAt": "13/07/2022",
@@ -4876,7 +4865,7 @@
     {
       "name": "Eurest (Canteen)",
       "rating": 5,
-      "createdAt": "14/06/2023",
+      "createdAt": "30/11/2026",
       "address1": "HSBC House",
       "address2": "58-59 Esplanade",
       "address3": "St. Helier",
@@ -5734,7 +5723,7 @@
     {
       "name": "The Marina Shop",
       "rating": 5,
-      "createdAt": "01/08/2023",
+      "createdAt": "30/11/2026",
       "address1": "St Helier Marina",
       "address2": "New North Quay",
       "address3": "St. Helier",
@@ -6273,7 +6262,7 @@
     {
       "name": "St James Wine Bar",
       "rating": 5,
-      "createdAt": "10/10/2022",
+      "createdAt": "30/11/2026",
       "address1": "St James Wine Bar Brasserie",
       "address2": "5 Rue du Funchal",
       "address3": "St. Helier",
@@ -6575,8 +6564,8 @@
       "address2": "La Route des Quennevais",
       "address3": "St. Brelade",
       "postCode": "JE3 8FX",
-      "latitude": 49.18316,
-      "longitude": -2.176
+      "latitude": 49.19272,
+      "longitude": -2.20065
     },
     {
       "name": "Undercliff Guest House",
@@ -7087,7 +7076,7 @@
     {
       "name": "Green Island Village Store",
       "rating": 5,
-      "createdAt": "05/09/2022",
+      "createdAt": "30/11/2026",
       "address1": "Green Island",
       "address2": "La Grande Route de la Côte",
       "address3": "St. Clement",
@@ -7461,7 +7450,7 @@
     {
       "name": "Harriet & Rose",
       "rating": 5,
-      "createdAt": "25/10/2023",
+      "createdAt": "30/11/2026",
       "address1": null,
       "address2": "71 King Street",
       "address3": "St. Helier",
@@ -7820,17 +7809,6 @@
       "postCode": "JE2 4WL",
       "latitude": 49.18573,
       "longitude": -2.104436
-    },
-    {
-      "name": "Domingos Food Truck",
-      "rating": 4,
-      "createdAt": "02/05/2026",
-      "address1": null,
-      "address2": null,
-      "address3": null,
-      "postCode": null,
-      "latitude": null,
-      "longitude": null
     },
     {
       "name": "Muddy Duck",
@@ -8495,7 +8473,7 @@
     {
       "name": "The Hungry Man",
       "rating": 2,
-      "createdAt": "25/06/2025",
+      "createdAt": "23/06/2025",
       "address1": "Hungry Man",
       "address2": "La Brecque du Nord",
       "address3": "Trinity",
@@ -8845,17 +8823,6 @@
       "longitude": -2.157534
     },
     {
-      "name": "Hotel La Place",
-      "rating": 4,
-      "createdAt": "19/07/2025",
-      "address1": "La Route du Coin",
-      "address2": "St. Brelade",
-      "address3": "St. Brelade",
-      "postCode": "JE3 8BT",
-      "latitude": 49.196489,
-      "longitude": -2.177119
-    },
-    {
       "name": "L'Horizon Hotel & Spa",
       "rating": 4,
       "createdAt": "25/10/2023",
@@ -9122,7 +9089,7 @@
     {
       "name": "Maison La Mare",
       "rating": 5,
-      "createdAt": "06/01/2023",
+      "createdAt": "30/11/2026",
       "address1": "Maison La Mare",
       "address2": "33 King Street",
       "address3": "St. Helier",
@@ -9661,7 +9628,7 @@
     {
       "name": "Me and The Farmer Farm Shop",
       "rating": 3,
-      "createdAt": "25/10/2024",
+      "createdAt": "07/10/2026",
       "address1": "Brooklands",
       "address2": "Longfield Avenue",
       "address3": "St. Brelade",
@@ -10548,6 +10515,17 @@
       "postCode": "JE2 7RL",
       "latitude": 49.182513,
       "longitude": -2.09132
+    },
+    {
+      "name": "Silver Springs Residential & Nursing Home",
+      "rating": 5,
+      "createdAt": "30/11/2026",
+      "address1": null,
+      "address2": "Silver Springs Care Home",
+      "address3": "St. Brelade",
+      "postCode": "JE3 8DB",
+      "latitude": null,
+      "longitude": null
     },
     {
       "name": "Paraiso Cafe",

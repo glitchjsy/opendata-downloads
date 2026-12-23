@@ -2,10 +2,66 @@
   "pagination": {
     "totalPages": 1,
     "page": 1,
-    "totalItems": 9366,
+    "totalItems": 9374,
     "limit": 1000000
   },
   "results": [
+    {
+      "author": "Treasury and Exchequer",
+      "publishDate": "2026-11-25",
+      "producer": "Freedom of Information office",
+      "id": 9849,
+      "title": "Tax Agents "
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-24",
+      "producer": "Freedom of Information office",
+      "id": 9848,
+      "title": "Air conditioning units - Planning applications"
+    },
+    {
+      "author": "Children, Young People, Education and Skills",
+      "publishDate": "2026-11-24",
+      "producer": "Freedom of Information office",
+      "id": 9847,
+      "title": "Jersey Library Audio-Visual Stock"
+    },
+    {
+      "author": "Digital Services",
+      "publishDate": "2026-11-24",
+      "producer": "Freedom of Information office",
+      "id": 9845,
+      "title": "AI"
+    },
+    {
+      "author": "Children, Young People, Education and Skills",
+      "publishDate": "2026-11-20",
+      "producer": "Freedom of Information office",
+      "id": 9844,
+      "title": "Hautlieu Science Timetables"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-20",
+      "producer": "Freedom of Information office",
+      "id": 9842,
+      "title": "THC Driving Threshold"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-20",
+      "producer": "Freedom of Information office",
+      "id": 9841,
+      "title": "Bio Diesel Discount"
+    },
+    {
+      "author": "States of Jersey Police",
+      "publishDate": "2026-11-19",
+      "producer": "Freedom of Information office",
+      "id": 9839,
+      "title": "Information on investigation and deployment regarding reported drone activity - 30th and 31st October 2026"
+    },
     {
       "author": "Health and Care Jersey",
       "publishDate": "2026-12-21",
