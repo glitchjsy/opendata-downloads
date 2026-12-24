@@ -2,10 +2,73 @@
   "pagination": {
     "totalPages": 1,
     "page": 1,
-    "totalItems": 9374,
+    "totalItems": 9383,
     "limit": 1000000
   },
   "results": [
+    {
+      "author": "States of Jersey Police",
+      "publishDate": "2026-12-04",
+      "producer": "Freedom of Information office",
+      "id": 9861,
+      "title": "Child Grooming Awareness and Training for the States of Jersey Police"
+    },
+    {
+      "author": "States Greffe",
+      "publishDate": "2026-11-27",
+      "producer": "Freedom of Information office",
+      "id": 9858,
+      "title": "PPC Report"
+    },
+    {
+      "author": "Cabinet Office",
+      "publishDate": "2026-11-26",
+      "producer": "Freedom of Information office",
+      "id": 9856,
+      "title": "Drone Activity"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-26",
+      "producer": "Freedom of Information office",
+      "id": 9855,
+      "title": "Le Braye Annual Rent"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-26",
+      "producer": "Freedom of Information office",
+      "id": 9854,
+      "title": "Planning applications"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-26",
+      "producer": "Freedom of Information office",
+      "id": 9853,
+      "title": "Historic Active PFOS chemicals"
+    },
+    {
+      "author": "Infrastructure and Environment",
+      "publishDate": "2026-11-26",
+      "producer": "Freedom of Information office",
+      "id": 9852,
+      "title": "Trading Standards complaints"
+    },
+    {
+      "author": "Children, Young People, Education and Skills",
+      "publishDate": "2026-11-25",
+      "producer": "Freedom of Information office",
+      "id": 9851,
+      "title": "Safeguarding referrals for grooming-related concerns"
+    },
+    {
+      "author": "Cabinet Office",
+      "publishDate": "2026-11-25",
+      "producer": "Freedom of Information office",
+      "id": 9850,
+      "title": "Appointment of Interim Charity Commissioner"
+    },
     {
       "author": "Treasury and Exchequer",
       "publishDate": "2026-11-25",
