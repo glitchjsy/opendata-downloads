@@ -6161,17 +6161,6 @@
       "longitude": -2.110614
     },
     {
-      "name": "Jade Garden Restaurant",
-      "rating": 5,
-      "createdAt": "06/06/2024",
-      "address1": "Jade Garden",
-      "address2": "4-6  Market Street",
-      "address3": "St. Helier",
-      "postCode": "JE2 4WY",
-      "latitude": 49.184763,
-      "longitude": -2.103724
-    },
-    {
       "name": "Cucina",
       "rating": 3,
       "createdAt": "13/11/2024",
@@ -8044,7 +8033,7 @@
     {
       "name": "St. Mary's Youth Project",
       "rating": 3,
-      "createdAt": "01/02/2022",
+      "createdAt": "03/12/2026",
       "address1": "St Mary's Youth and Community Centre",
       "address2": "La Rue du Pont",
       "address3": "St. Mary",
@@ -8141,7 +8130,7 @@
       "longitude": -2.155597
     },
     {
-      "name": "Izakaya",
+      "name": "Izakaya 27/10/2023",
       "rating": 4,
       "createdAt": "13/12/2023",
       "address1": "Unit 12",
@@ -10262,6 +10251,17 @@
       "postCode": "JE2 4WF",
       "latitude": 49.1842,
       "longitude": -2.10537
+    },
+    {
+      "name": "Atlantico",
+      "rating": 3,
+      "createdAt": "02/12/2026",
+      "address1": "Shop",
+      "address2": "12  La Motte Street",
+      "address3": "St. Helier",
+      "postCode": "JE2 4SY",
+      "latitude": 49.18367,
+      "longitude": -2.10232
     },
     {
       "name": "Golden Bowl",
