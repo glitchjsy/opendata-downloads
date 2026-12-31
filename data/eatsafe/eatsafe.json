@@ -10253,6 +10253,17 @@
       "longitude": -2.10537
     },
     {
+      "name": "Roast",
+      "rating": 4,
+      "createdAt": "09/12/2026",
+      "address1": "Roast",
+      "address2": "28  Sand Street",
+      "address3": "St. Helier",
+      "postCode": "JE2 3QF",
+      "latitude": 49.18566,
+      "longitude": -2.11093
+    },
+    {
       "name": "Atlantico",
       "rating": 3,
       "createdAt": "02/12/2026",
