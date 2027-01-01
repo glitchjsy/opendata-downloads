@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T08:42:03.076Z",
+  "generatedAt": "2027-01-01T08:57:57.630Z",
   "datasets": {
     "eatsafe": {
       "files": [
         {
           "path": "eatsafe/eatsafe.json",
-          "sizeBytes": 289599
+          "sizeBytes": 289618
         },
         {
           "path": "eatsafe/eatsafe.csv",
-          "sizeBytes": 93402
+          "sizeBytes": 93421
         }
       ]
     },
@@ -113,11 +113,11 @@
       "files": [
         {
           "path": "foi-requests/foi-requests.json",
-          "sizeBytes": 2085072
+          "sizeBytes": 2085285
         },
         {
           "path": "foi-requests/foi-requests.csv",
-          "sizeBytes": 1081867
+          "sizeBytes": 1081973
         }
       ]
     },
@@ -137,7 +137,7 @@
       "files": [
         {
           "path": "parking-spaces/parking-spaces.csv",
-          "sizeBytes": 8328798
+          "sizeBytes": 8342450
         }
       ]
     }

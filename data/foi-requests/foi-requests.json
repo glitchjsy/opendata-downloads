@@ -1,11 +1,18 @@
 {
   "pagination": {
     "page": 1,
-    "totalItems": 9383,
+    "totalItems": 9384,
     "limit": 1000000,
     "totalPages": 1
   },
   "results": [
+    {
+      "author": "States of Jersey Police",
+      "publishDate": "2026-12-07",
+      "producer": "Freedom of Information office",
+      "id": 9862,
+      "title": "Police Vehicles Information Request"
+    },
     {
       "author": "States of Jersey Police",
       "publishDate": "2026-12-04",
